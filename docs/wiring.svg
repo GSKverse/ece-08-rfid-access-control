@@ -1,0 +1,114 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 940 668' width='940' height='668' font-family='Segoe UI,Helvetica,Arial,sans-serif'>
+<rect width='940' height='668' fill='#ffffff'/>
+<text x='470.0' y='34.0' font-size='18' text-anchor='middle' fill='#111827' font-weight='600' >Wiring: RFID Door Access Control System</text>
+<rect x='40' y='74' width='170' height='388' rx='10' fill='#0f766e'/>
+<text x='125.0' y='100.0' font-size='14' text-anchor='middle' fill='#ffffff' font-weight='600' >Arduino Uno</text>
+<text x='200.0' y='130.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >5V</text>
+<line x1='210' y1='126' x2='250' y2='126' stroke='#dc2626' stroke-width='3'/>
+<rect x='250' y='116' width='88' height='20' rx='10' fill='#dc2626' fill-opacity='0.12' stroke='#dc2626'/>
+<text x='259.0' y='130.0' font-size='11.5' text-anchor='start' fill='#dc2626' font-weight='600' >power rail</text>
+<text x='200.0' y='158.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >3.3V</text>
+<line x1='210' y1='154' x2='250' y2='154' stroke='#f97316' stroke-width='3'/>
+<rect x='250' y='144' width='88' height='20' rx='10' fill='#f97316' fill-opacity='0.12' stroke='#f97316'/>
+<text x='259.0' y='158.0' font-size='11.5' text-anchor='start' fill='#f97316' font-weight='600' >power rail</text>
+<text x='200.0' y='186.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >GND</text>
+<line x1='210' y1='182' x2='250' y2='182' stroke='#111827' stroke-width='3'/>
+<rect x='250' y='172' width='109' height='20' rx='10' fill='#111827' fill-opacity='0.12' stroke='#111827'/>
+<text x='259.0' y='186.0' font-size='11.5' text-anchor='start' fill='#111827' font-weight='600' >common ground</text>
+<text x='200.0' y='214.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D3</text>
+<line x1='210' y1='210' x2='250' y2='210' stroke='#db2777' stroke-width='3'/>
+<rect x='250' y='200' width='81' height='20' rx='10' fill='#db2777' fill-opacity='0.12' stroke='#db2777'/>
+<text x='259.0' y='214.0' font-size='11.5' text-anchor='start' fill='#db2777' font-weight='600' >Servo.SIG</text>
+<text x='200.0' y='242.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D4</text>
+<line x1='210' y1='238' x2='250' y2='238' stroke='#ea580c' stroke-width='3'/>
+<rect x='250' y='228' width='137' height='20' rx='10' fill='#ea580c' fill-opacity='0.12' stroke='#ea580c'/>
+<text x='259.0' y='242.0' font-size='11.5' text-anchor='start' fill='#ea580c' font-weight='600' >Indicators.Buzzer</text>
+<text x='200.0' y='270.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D5</text>
+<line x1='210' y1='266' x2='250' y2='266' stroke='#4f46e5' stroke-width='3'/>
+<rect x='250' y='256' width='158' height='20' rx='10' fill='#4f46e5' fill-opacity='0.12' stroke='#4f46e5'/>
+<text x='259.0' y='270.0' font-size='11.5' text-anchor='start' fill='#4f46e5' font-weight='600' >Indicators.LED green</text>
+<text x='200.0' y='298.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D6</text>
+<line x1='210' y1='294' x2='250' y2='294' stroke='#059669' stroke-width='3'/>
+<rect x='250' y='284' width='144' height='20' rx='10' fill='#059669' fill-opacity='0.12' stroke='#059669'/>
+<text x='259.0' y='298.0' font-size='11.5' text-anchor='start' fill='#059669' font-weight='600' >Indicators.LED red</text>
+<text x='200.0' y='326.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D9</text>
+<line x1='210' y1='322' x2='250' y2='322' stroke='#2563eb' stroke-width='3'/>
+<rect x='250' y='312' width='95' height='20' rx='10' fill='#2563eb' fill-opacity='0.12' stroke='#2563eb'/>
+<text x='259.0' y='326.0' font-size='11.5' text-anchor='start' fill='#2563eb' font-weight='600' >MFRC522.RST</text>
+<text x='200.0' y='354.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D10</text>
+<line x1='210' y1='350' x2='250' y2='350' stroke='#ca8a04' stroke-width='3'/>
+<rect x='250' y='340' width='130' height='20' rx='10' fill='#ca8a04' fill-opacity='0.12' stroke='#ca8a04'/>
+<text x='259.0' y='354.0' font-size='11.5' text-anchor='start' fill='#ca8a04' font-weight='600' >MFRC522.SDA (SS)</text>
+<text x='200.0' y='382.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D11</text>
+<line x1='210' y1='378' x2='250' y2='378' stroke='#9333ea' stroke-width='3'/>
+<rect x='250' y='368' width='102' height='20' rx='10' fill='#9333ea' fill-opacity='0.12' stroke='#9333ea'/>
+<text x='259.0' y='382.0' font-size='11.5' text-anchor='start' fill='#9333ea' font-weight='600' >MFRC522.MOSI</text>
+<text x='200.0' y='410.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D12</text>
+<line x1='210' y1='406' x2='250' y2='406' stroke='#16a34a' stroke-width='3'/>
+<rect x='250' y='396' width='102' height='20' rx='10' fill='#16a34a' fill-opacity='0.12' stroke='#16a34a'/>
+<text x='259.0' y='410.0' font-size='11.5' text-anchor='start' fill='#16a34a' font-weight='600' >MFRC522.MISO</text>
+<text x='200.0' y='438.0' font-size='12.5' text-anchor='end' fill='#ffffff' font-weight='700' >D13</text>
+<line x1='210' y1='434' x2='250' y2='434' stroke='#0891b2' stroke-width='3'/>
+<rect x='250' y='424' width='95' height='20' rx='10' fill='#0891b2' fill-opacity='0.12' stroke='#0891b2'/>
+<text x='259.0' y='438.0' font-size='11.5' text-anchor='start' fill='#0891b2' font-weight='600' >MFRC522.SCK</text>
+<rect x='640' y='74' width='250' height='242' rx='10' fill='#1e3a8a'/>
+<text x='765.0' y='100.0' font-size='13.5' text-anchor='middle' fill='#ffffff' font-weight='600' >MFRC522</text>
+<text x='652.0' y='130.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >3.3V</text>
+<line x1='600' y1='126' x2='640' y2='126' stroke='#f97316' stroke-width='3'/>
+<rect x='550' y='116' width='50' height='20' rx='10' fill='#f97316' fill-opacity='0.12' stroke='#f97316'/>
+<text x='575.0' y='130.0' font-size='11.5' text-anchor='middle' fill='#f97316' font-weight='700' >3.3V</text>
+<text x='652.0' y='158.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >RST</text>
+<line x1='600' y1='154' x2='640' y2='154' stroke='#2563eb' stroke-width='3'/>
+<rect x='566' y='144' width='34' height='20' rx='10' fill='#2563eb' fill-opacity='0.12' stroke='#2563eb'/>
+<text x='583.0' y='158.0' font-size='11.5' text-anchor='middle' fill='#2563eb' font-weight='700' >D9</text>
+<text x='652.0' y='186.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >GND</text>
+<line x1='600' y1='182' x2='640' y2='182' stroke='#111827' stroke-width='3'/>
+<rect x='558' y='172' width='42' height='20' rx='10' fill='#111827' fill-opacity='0.12' stroke='#111827'/>
+<text x='579.0' y='186.0' font-size='11.5' text-anchor='middle' fill='#111827' font-weight='700' >GND</text>
+<text x='652.0' y='214.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >MISO</text>
+<line x1='600' y1='210' x2='640' y2='210' stroke='#16a34a' stroke-width='3'/>
+<rect x='558' y='200' width='42' height='20' rx='10' fill='#16a34a' fill-opacity='0.12' stroke='#16a34a'/>
+<text x='579.0' y='214.0' font-size='11.5' text-anchor='middle' fill='#16a34a' font-weight='700' >D12</text>
+<text x='652.0' y='242.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >MOSI</text>
+<line x1='600' y1='238' x2='640' y2='238' stroke='#9333ea' stroke-width='3'/>
+<rect x='558' y='228' width='42' height='20' rx='10' fill='#9333ea' fill-opacity='0.12' stroke='#9333ea'/>
+<text x='579.0' y='242.0' font-size='11.5' text-anchor='middle' fill='#9333ea' font-weight='700' >D11</text>
+<text x='652.0' y='270.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >SCK</text>
+<line x1='600' y1='266' x2='640' y2='266' stroke='#0891b2' stroke-width='3'/>
+<rect x='558' y='256' width='42' height='20' rx='10' fill='#0891b2' fill-opacity='0.12' stroke='#0891b2'/>
+<text x='579.0' y='270.0' font-size='11.5' text-anchor='middle' fill='#0891b2' font-weight='700' >D13</text>
+<text x='652.0' y='298.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >SDA (SS)</text>
+<line x1='600' y1='294' x2='640' y2='294' stroke='#ca8a04' stroke-width='3'/>
+<rect x='558' y='284' width='42' height='20' rx='10' fill='#ca8a04' fill-opacity='0.12' stroke='#ca8a04'/>
+<text x='579.0' y='298.0' font-size='11.5' text-anchor='middle' fill='#ca8a04' font-weight='700' >D10</text>
+<rect x='640' y='334' width='250' height='130' rx='10' fill='#1e3a8a'/>
+<text x='765.0' y='360.0' font-size='13.5' text-anchor='middle' fill='#ffffff' font-weight='600' >Servo</text>
+<text x='652.0' y='390.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >V+</text>
+<line x1='600' y1='386' x2='640' y2='386' stroke='#dc2626' stroke-width='3'/>
+<rect x='566' y='376' width='34' height='20' rx='10' fill='#dc2626' fill-opacity='0.12' stroke='#dc2626'/>
+<text x='583.0' y='390.0' font-size='11.5' text-anchor='middle' fill='#dc2626' font-weight='700' >5V</text>
+<text x='652.0' y='418.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >GND</text>
+<line x1='600' y1='414' x2='640' y2='414' stroke='#111827' stroke-width='3'/>
+<rect x='558' y='404' width='42' height='20' rx='10' fill='#111827' fill-opacity='0.12' stroke='#111827'/>
+<text x='579.0' y='418.0' font-size='11.5' text-anchor='middle' fill='#111827' font-weight='700' >GND</text>
+<text x='652.0' y='446.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >SIG</text>
+<line x1='600' y1='442' x2='640' y2='442' stroke='#db2777' stroke-width='3'/>
+<rect x='566' y='432' width='34' height='20' rx='10' fill='#db2777' fill-opacity='0.12' stroke='#db2777'/>
+<text x='583.0' y='446.0' font-size='11.5' text-anchor='middle' fill='#db2777' font-weight='700' >D3</text>
+<rect x='640' y='482' width='250' height='130' rx='10' fill='#1e3a8a'/>
+<text x='765.0' y='508.0' font-size='13.5' text-anchor='middle' fill='#ffffff' font-weight='600' >Indicators</text>
+<text x='652.0' y='538.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >LED green</text>
+<line x1='600' y1='534' x2='640' y2='534' stroke='#4f46e5' stroke-width='3'/>
+<rect x='566' y='524' width='34' height='20' rx='10' fill='#4f46e5' fill-opacity='0.12' stroke='#4f46e5'/>
+<text x='583.0' y='538.0' font-size='11.5' text-anchor='middle' fill='#4f46e5' font-weight='700' >D5</text>
+<text x='652.0' y='566.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >LED red</text>
+<line x1='600' y1='562' x2='640' y2='562' stroke='#059669' stroke-width='3'/>
+<rect x='566' y='552' width='34' height='20' rx='10' fill='#059669' fill-opacity='0.12' stroke='#059669'/>
+<text x='583.0' y='566.0' font-size='11.5' text-anchor='middle' fill='#059669' font-weight='700' >D6</text>
+<text x='652.0' y='594.0' font-size='12.5' text-anchor='start' fill='#ffffff' font-weight='700' >Buzzer</text>
+<line x1='600' y1='590' x2='640' y2='590' stroke='#ea580c' stroke-width='3'/>
+<rect x='566' y='580' width='34' height='20' rx='10' fill='#ea580c' fill-opacity='0.12' stroke='#ea580c'/>
+<text x='583.0' y='594.0' font-size='11.5' text-anchor='middle' fill='#ea580c' font-weight='700' >D4</text>
+<text x='470.0' y='628.0' font-size='11.5' text-anchor='middle' fill='#374151' font-weight='400' >Net-label style: pins with the same label are connected.</text>
+<text x='470.0' y='646.0' font-size='11' text-anchor='middle' fill='#6b7280' font-weight='400' >Red = 5 V supply, orange = 3.3 V, black = GND, other colours = signal nets</text>
+</svg>
